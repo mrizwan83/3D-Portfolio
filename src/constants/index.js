@@ -215,7 +215,7 @@ const experiences = [
         company_name: "App Academy",
         icon: aalogo, // Replace with your logo or image URL
         iconBg: "#383E56", // Customize the background color
-        date: "August 2023 - Present",
+        date: "August 2023 - May 2024",
         points: [
             "Administer mock technical interviews, provide debugging support, and host technical office hours.",
             "Monitor Job Seeker Study Hall, review progress on tasks, and provide project feedback and code review.",
