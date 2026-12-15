@@ -283,7 +283,7 @@ const projects = [
             },
 
             {
-                name: "Google Maps API",
+                name: "OpenStreetMap",
                 color: "aqua-text-gradient",
             },
             {
@@ -298,7 +298,7 @@ const projects = [
     {
         name: "FaceDiary",
         description:
-            "A full-stack clone of Facebook that uses React-Redux frontend and Ruby on Rails for the backend, providing a familiar social media experience for users.",
+            "A diary you can share. Write about your day and choose who reads each entry: only you, your friends, or everyone. Visitors can look around as a guest without signing up.",
         tags: [
             {
                 name: "React",
@@ -317,20 +317,17 @@ const projects = [
                 color: "pink-text-gradient",
             },
             {
-                name: "AWS S3",
+                name: "PostgreSQL",
                 color: "aqua-text-gradient",
             },
             {
-                name: "HTML",
-                color: "cyan-text-gradient",
-            },
-            {
-                name: "CSS",
+                name: "Playwright",
                 color: "cyan-text-gradient",
             },
         ],
         image: facediary,
         source_code_link: "https://github.com/mrizwan83/FaceDiary",
+        live_demo_link: "https://facediary-zry9.onrender.com",
     },
     {
         name: "AdventureScape",

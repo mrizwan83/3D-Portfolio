@@ -38,8 +38,8 @@ import scaleAIlogo from "./company/scaleAIlogo.png";
 import qaIcon from "./company/qa.svg";
 
 import rizzyprompts from "./rizzyprompts.png";
-import crawl from "./crawl.png";
-import facediary from "./facediary.png";
+import crawl from "./crawl.jpg";
+import facediary from "./facediary.jpg";
 import adventurescape from "./adventurescape.png";
 
 import githubSvg from "./images/github.svg";
