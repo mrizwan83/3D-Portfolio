@@ -247,6 +247,7 @@ const projects = [
         ],
         image: rizzyprompts,
         source_code_link: "https://github.com/mrizwan83/RizzyPrompts",
+        test_report_link: "https://mrizwan83.github.io/RizzyPrompts/",
         live_demo_link: "https://rizzy-prompts.vercel.app",
     },
     {
@@ -283,6 +284,7 @@ const projects = [
         ],
         image: crawl,
         source_code_link: "https://github.com/mrizwan83/crawl",
+        test_report_link: "https://mrizwan83.github.io/crawl/",
         live_demo_link: "https://crawl-qfz8.onrender.com",
     },
     {
@@ -317,6 +319,7 @@ const projects = [
         ],
         image: facediary,
         source_code_link: "https://github.com/mrizwan83/FaceDiary",
+        test_report_link: "https://mrizwan83.github.io/FaceDiary/",
         live_demo_link: "https://facediary-zry9.onrender.com",
     },
     {
@@ -343,6 +346,7 @@ const projects = [
         ],
         image: adventurescape,
         source_code_link: "https://github.com/mrizwan83/adventurescape",
+        test_report_link: "https://mrizwan83.github.io/adventurescape/test-report/",
         live_demo_link: "https://mrizwan83.github.io/adventurescape",
     },
 

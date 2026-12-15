@@ -15,7 +15,8 @@ const ProjectCard = ({
   tags,
   image,
   source_code_link,
-  live_demo_link
+  live_demo_link,
+  test_report_link
 }) => {
   return (
     <Tilt
@@ -76,6 +77,18 @@ const ProjectCard = ({
               </p>
             ))}
           </div>
+
+          {test_report_link && (
+            <a
+              href={test_report_link}
+              target='_blank'
+              rel='noreferrer'
+              aria-label={`See the test results for ${name}`}
+              className='mt-4 inline-block text-white text-[14px] underline underline-offset-4'
+            >
+              See the test results
+            </a>
+          )}
         </div>
       </motion.div>
     </Tilt>
@@ -96,7 +109,7 @@ const Works = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'
         >
-          Full-stack projects I've built on my own and with a team. Each card links to the code, and to a live demo where there is one.
+          Full-stack projects I've built on my own and with a team. Each card links to the code, the live site and the latest automated test results, with recordings.
         </motion.p>
       </div>
 
