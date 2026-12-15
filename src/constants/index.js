@@ -293,6 +293,7 @@ const projects = [
         ],
         image: crawl,
         source_code_link: "https://github.com/mrizwan83/crawl",
+        live_demo_link: "https://crawl-qfz8.onrender.com",
     },
     {
         name: "FaceDiary",
