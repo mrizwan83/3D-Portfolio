@@ -201,7 +201,7 @@ const experiences = [
         company_name: "Scale AI",
         icon: scaleAIlogo,
         iconBg: "#000000",
-        date: "July 2023 - Present",
+        date: "July 2023 - December 2023",
         points: [
             "Engaging in diverse projects to train generative AI models and deliver innovative solutions.",
             "Evaluating chatbots through thoughtful prompts and ratings to optimize conversational interactions and enhance user experience.",
