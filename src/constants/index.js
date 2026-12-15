@@ -236,7 +236,7 @@ const projects = [
     {
         name: "RizzyPrompts",
         description:
-            "A modern Next.js 13 full-stack application that allows users to explore a collection of AI prompts, share their ideas, collaborate with others, and vote on the most inspiring prompts in the field of artificial intelligence.",
+            "A full-stack Next.js app that allows users to explore a collection of AI prompts, share their ideas, collaborate with others, and vote on the most inspiring prompts in the field of artificial intelligence.",
         tags: [
             {
                 name: "Next.js",
@@ -257,6 +257,7 @@ const projects = [
         ],
         image: rizzyprompts,
         source_code_link: "https://github.com/mrizwan83/RizzyPrompts",
+        live_demo_link: "https://rizzy-prompts.vercel.app",
     },
     {
         name: "Crawl",
