@@ -24,8 +24,6 @@ import {
     awss3,
     scss,
     axios,
-    googlemaps,
-    heroku,
     playwright,
     docker,
     githubactions,
@@ -159,14 +157,6 @@ const technologies = [
         name: "Axios",
         icon: axios,
     },
-    {
-        name: "Google Maps API",
-        icon: googlemaps,
-    },
-    {
-        name: "Heroku",
-        icon: heroku,
-    },
 ];
 
 // Newest first
@@ -215,7 +205,7 @@ const experiences = [
         iconBg: "#01030f",
         date: "July 2023",
         points: [
-            "Built a full-stack Next.js 13 app for sharing, discovering and voting on AI prompts.",
+            "Built a full-stack Next.js app for sharing, discovering and voting on AI prompts.",
             "Used NextAuth for Google and GitHub sign-in, MongoDB for storage and Tailwind CSS for styling.",
         ],
     },
@@ -332,27 +322,23 @@ const projects = [
     {
         name: "AdventureScape",
         description:
-            "A Canvas-based game inspired by Pokemon and Runescape, built with HTML Canvas and JavaScript, offering an immersive gaming experience.",
+            "A small role-playing game for computers and phones. Free four cursed neighbors and bring daylight back to the island. Playwright tests play it from start to finish.",
         tags: [
             {
-                name: "JavaScript",
-                color: "gold-text-gradient",
-            },
-            {
-                name: "HTML",
-                color: "cyan-text-gradient",
-            },
-            {
-                name: "SCSS",
-                color: "pink-text-gradient",
+                name: "TypeScript",
+                color: "blue-text-gradient",
             },
             {
                 name: "HTML Canvas",
                 color: "aqua-text-gradient",
             },
             {
-                name: "GSAP (GreenSock)",
-                color: "blue-text-gradient",
+                name: "Playwright",
+                color: "green-text-gradient",
+            },
+            {
+                name: "Vite",
+                color: "pink-text-gradient",
             },
         ],
         image: adventurescape,

@@ -26,8 +26,6 @@ import rails from "./tech/rails.png";
 import awss3 from "./tech/awss3.png";
 import scss from "./tech/scss.png";
 import axios from "./tech/axios.svg";
-import googlemaps from "./tech/googlemaps.png";
-import heroku from "./tech/heroku.png";
 import playwright from "./tech/playwright.svg";
 import docker from "./tech/docker.png";
 import githubactions from "./tech/githubactions.svg";
@@ -40,7 +38,7 @@ import qaIcon from "./company/qa.svg";
 import rizzyprompts from "./rizzyprompts.png";
 import crawl from "./crawl.jpg";
 import facediary from "./facediary.jpg";
-import adventurescape from "./adventurescape.png";
+import adventurescape from "./adventurescape.jpg";
 
 import githubSvg from "./images/github.svg";
 import linkedInSvg from "./images/linkedIn.svg";
@@ -80,8 +78,6 @@ export {
   awss3,
   scss,
   axios,
-  googlemaps,
-  heroku,
   playwright,
   docker,
   githubactions,
