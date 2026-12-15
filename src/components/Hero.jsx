@@ -13,7 +13,7 @@ const Hero = () => {
         </div>
         <div>
           <h1 className={`${styles.heroHeadText} text-white  `}>Hi, I'm <span className='text-[#20b2aa]'>Mohammad</span></h1>
-          <p className={`${styles.heroSubText} mt-2 bg-contain text-white-100 `}>Full-Stack Web Developer |<br className='sm:block hidden' /> Software Engineer </p>
+          <p className={`${styles.heroSubText} mt-2 bg-contain text-white-100 `}>QA Engineer |<br className='sm:block hidden' /> Test Automation</p>
         </div>
       </div>
       <ComputersCanvas />

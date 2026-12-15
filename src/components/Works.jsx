@@ -36,19 +36,21 @@ const ProjectCard = ({
             />
 
             <div className='absolute inset-0 flex justify-between m-3 card-img-hover'>
-              <div
-                onClick={() => window.open(live_demo_link, "_blank")}
-                className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
-              >
-                <img
-                  src={livelink}
-                  alt='live website link'
-                  className='w-1/2 h-1/2 object-contain'
-                />
-              </div>
+              {live_demo_link && (
+                <div
+                  onClick={() => window.open(live_demo_link, "_blank")}
+                  className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
+                >
+                  <img
+                    src={livelink}
+                    alt='live website link'
+                    className='w-1/2 h-1/2 object-contain'
+                  />
+                </div>
+              )}
               <div
                 onClick={() => window.open(source_code_link, "_blank")}
-                className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
+                className='black-gradient w-10 h-10 ml-auto rounded-full flex justify-center items-center cursor-pointer'
               >
                 <img
                   src={github}
@@ -94,9 +96,7 @@ const Works = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'
         >
-          Explore my portfolio of real-world projects that demonstrate my skills in solving complex problems and working with diverse technologies.
-          Each project is accompanied by a brief description and links to their code repositories and live demos,
-          showcasing my ability to deliver innovative and user-friendly solutions.
+          Full-stack projects I've built on my own and with a team. Each card links to the code, and to a live demo where there is one.
         </motion.p>
       </div>
 

@@ -28,10 +28,14 @@ import scss from "./tech/scss.png";
 import axios from "./tech/axios.svg";
 import googlemaps from "./tech/googlemaps.png";
 import heroku from "./tech/heroku.png";
+import playwright from "./tech/playwright.svg";
+import docker from "./tech/docker.png";
+import githubactions from "./tech/githubactions.svg";
 
 
 import aalogo from "./company/aalogo.png";
 import scaleAIlogo from "./company/scaleAIlogo.png";
+import qaIcon from "./company/qa.svg";
 
 import rizzyprompts from "./rizzyprompts.png";
 import crawl from "./crawl.png";
@@ -43,7 +47,6 @@ import linkedInSvg from "./images/linkedIn.svg";
 import portfolioSvg from "./images/portfolio.svg";
 import resumeSvg from "./images/resume.svg";
 import phoneSvg from "./images/phone.svg";
-import gDriveSvg from "./images/googledrive.svg";
 import emailSvg from "./images/email.svg";
 
 
@@ -69,6 +72,7 @@ export {
   threejs,
   aalogo,
   scaleAIlogo,
+  qaIcon,
   next,
   python,
   postgresql,
@@ -78,6 +82,9 @@ export {
   axios,
   googlemaps,
   heroku,
+  playwright,
+  docker,
+  githubactions,
   rizzyprompts,
   crawl,
   facediary,
@@ -88,6 +95,5 @@ export {
   portfolioSvg,
   resumeSvg,
   phoneSvg,
-  gDriveSvg,
   emailSvg
 };
